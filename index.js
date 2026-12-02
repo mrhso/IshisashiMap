@@ -28,7 +28,7 @@ const __bored__ = (fwd, rev) => {
         if (checkChina && !isInGoogle(heck)) {
             console.warn(`Non-Chinese coords found, returning as-is: (${heck.lat}, ${heck.lon})`);
             return heck;
-        };
+        }
 
         let curr = rev(heck, false);
         let diff = { lat: Infinity, lon: Infinity };
@@ -44,8 +44,8 @@ const __bored__ = (fwd, rev) => {
             if (Math.max(Math.abs(diff.lat), Math.abs(diff.lon)) < Math.max(Math.abs(minDiff.lat), Math.abs(minDiff.lon))) {
                 minDiff = diff;
                 minDiffCurr = curr;
-            };
-        };
+            }
+        }
 
         return minDiffCurr;
     };
